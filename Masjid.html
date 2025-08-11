@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Jadwal Sholat & Pengumuman</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #0b2f3a;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+    header {
+        background-color: #14545e;
+        padding: 10px;
+        text-align: center;
+        font-size: 1.5em;
+        font-weight: bold;
+    }
+    .main {
+        display: flex;
+        flex: 1;
+    }
+    .jadwal-sholat {
+        flex: 1;
+        padding: 15px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 1.5em;
+    }
+    th, td {
+        padding: 10px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        text-align: center;
+    }
+    .jadwal-kajian {
+        flex: 1;
+        padding: 15px;
+        background-color: #103c46;
+    }
+    .kajian-item {
+        background-color: rgba(255,255,255,0.1);
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+    footer {
+        background-color: #14545e;
+        padding: 10px;
+        font-size: 1.2em;
+        white-space: nowrap;
+        overflow: hidden;
+        position: relative;
+    }
+    footer span {
+        display: inline-block;
+        padding-left: 100%;
+        animation: runningText 20s linear infinite;
+    }
+    @keyframes runningText {
+        from { transform: translateX(0%); }
+        to { transform: translateX(-100%); }
+    }
+</style>
+</head>
+<body>
+<header>
+    Masjid Al-Falah - Bandung
+</header>
+
+<div class="main">
+    <div class="jadwal-sholat">
+        <h2 style="text-align:center;">Jadwal Sholat Hari Ini</h2>
+        <table>
+            <tr><th>Sholat</th><th>Waktu</th></tr>
+            <tr><td>Subuh</td><td>04:41</td></tr>
+            <tr><td>Dzuhur</td><td>11:56</td></tr>
+            <tr><td>Ashar</td><td>15:15</td></tr>
+            <tr><td>Maghrib</td><td>17:52</td></tr>
+            <tr><td>Isya</td><td>19:05</td></tr>
+        </table>
+    </div>
+
+    <div class="jadwal-kajian">
+        <h2 style="text-align:center;">Jadwal Kajian</h2>
+        <div class="kajian-item">
+            <strong>Senin, 12 Agustus 2025</strong><br>
+            Ustadz Ahmad Hidayat<br>
+            Tema: "Keutamaan Sedekah"
+        </div>
+        <div class="kajian-item">
+            <strong>Rabu, 14 Agustus 2025</strong><br>
+            Ustadz Yusuf Mansur<br>
+            Tema: "Tafsir Surat Al-Mulk"
+        </div>
+    </div>
+</div>
+
+<footer>
+    <span>Pengumuman: Mohon jamaah mematikan HP saat sholat | Penerimaan zakat dibuka setiap hari setelah sholat Dzuhur | Kajian rutin malam Jumat dimulai pukul 19:30</span>
+</footer>
+</body>
+</html>
